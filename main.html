@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Issues Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h2>
+        <img src="./assets/github-logo.png" alt="" width="30px" height="30px" />
+        GitHub Issues Tracker
+      </h2>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search issue..." />
+        <button onclick="searchIssues()">+ New Issue</button>
+      </div>
+    </nav>
+
+    <div class="tabs">
+      <button id="allBtn" onclick="loadIssues('all')">All</button>
+      <button id="openBtn" onclick="loadIssues('open')">Open</button>
+      <button id="closedBtn" onclick="loadIssues('closed')">Closed</button>
+    </div>
+
+    <div class="issue">
+      <div class="project-issue">
+        <div><img src="./assets/Aperture.png" alt="" /></div>
+        <div>
+          <h4>50 Issues</h4>
+          <p style="color: #64748b; font-weight: bold">
+            Track and manage your project issues
+          </p>
+        </div>
+      </div>
+      <div>
+        <img src="./assets/Ellipse 2.png" alt="" /> Open
+        <img src="./assets/Ellipse 2 (1).png" alt="" /> Closed
+      </div>
+    </div>
+
+    <div id="loading">Loading...</div>
+    <div id="issues-container" class="issues-grid"></div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">X</span>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

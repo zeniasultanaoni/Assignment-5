@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Issues Tracker - Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+  </head>
+  <body>
+    <div class="login-container">
+      <img src="./assets/github-logo.png" alt="" class="logo" />
+
+      <h1>GitHub Issues Tracker</h1>
+      <p style="color: #64748b">Sign in to manage your issues</p>
+      <div>
+        <label for="username" style="text-align: left; display: block"
+          >Username</label
+        >
+        <input id="username" type="text" placeholder="Enter Username" />
+        <p style="text-align: left; color: #4a00ff">Default : admin</p>
+      </div>
+
+      <div>
+        <label for="password" style="text-align: left; display: block"
+          >Password</label
+        >
+        <input id="password" type="password" placeholder="Enter Password" />
+        <p style="text-align: left; color: #4a00ff">Default : admin123</p>
+      </div>
+
+      <button onclick="login()">Sign In</button>
+
+      <div class="or">
+        <span>OR</span>
+      </div>
+      <div>
+        <p style="color: #64748b; font-weight: bold">Demo Credentials:</p>
+      </div>
+      <div class="username-password">
+        <p>
+          <span style="font-weight: bold">Username</span> : <span>admin</span>
+        </p>
+        <p>
+          <span style="font-weight: bold">Password</span> :
+          <span>admin123</span>
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
